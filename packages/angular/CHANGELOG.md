@@ -1,5 +1,13 @@
 # @silverpoint/angular
 
+## 0.11.2
+
+### Patch Changes
+
+- @silverpoint/core@0.11.2
+  - @silverpoint/grounds@0.11.2
+  - @silverpoint/marp@0.11.2
+
 ## 0.11.1
 
 ### Patch Changes

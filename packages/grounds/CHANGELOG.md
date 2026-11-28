@@ -1,5 +1,11 @@
 # @silverpoint/grounds
 
+## 0.11.2
+
+### Patch Changes
+
+- @silverpoint/core@0.11.2
+
 ## 0.11.1
 
 ### Patch Changes
